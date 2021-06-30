@@ -5,4 +5,4 @@
 
 2. [Buscar Espacios](https://github.com/FieldFind/FrontEnd/wiki/Buscar-espacios)
 
-3. Ver Reservas
+3. [Ver Reservas](https://github.com/FieldFind/FrontEnd/wiki/Ver-Reservas)
