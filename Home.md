@@ -7,4 +7,4 @@
 
 3. [Ver Reservas](https://github.com/FieldFind/FrontEnd/wiki/Ver-Reservas)
 
-3. [Soporte](https://github.com/FieldFind/FrontEnd/wiki/Ver-Reservas)
+3. [Soporte](https://github.com/FieldFind/FrontEnd/wiki/Soporte)
